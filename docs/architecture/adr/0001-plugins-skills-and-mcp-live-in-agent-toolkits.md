@@ -32,7 +32,7 @@ This repository is the public mirror of the Agent Toolkits plugin logos, publish
 
 A search of the tracked files on 2026-12-18 found only `README.md` and the `toolkits/<pack>/assets/logo.png` and `logo.svg` pairs. No `.claude-plugin/`, `.codex-plugin/`, `plugin.json`, `marketplace.json`, `SKILL.md`, `.mcp.json`, `.cursor/`, `.agents/`, agent `commands/` or MCP server directory: **none found** to move. `toolkits/mcp-development/assets/` is the logo of the MCP development pack, not an MCP server.
 
-`docs/` (this record, the ADR guide and template) and `AGENTS.md` are the only files in the mirror that Agent Toolkits does not publish; icon syncs must not overwrite or remove them.
+Agent Toolkits publishes only the `toolkits/<pack>/assets/logo.png` and `logo.svg` files here (`scripts/sync-plugin-icons.mjs`). `README.md`, `AGENTS.md` and `docs/` (this record, the ADR guide and template) are maintained in this repository; icon syncs must not overwrite or remove them.
 
 ## Related
 

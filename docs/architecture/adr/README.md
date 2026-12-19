@@ -62,8 +62,8 @@ Small, local choices go in the pull request description instead. Logo changes ar
 
 ## Kept out of icon syncs
 
-`docs/` and `AGENTS.md` are the only files here that Agent Toolkits does not publish. Icon
-syncs must not overwrite or remove them.
+Agent Toolkits publishes only the `toolkits/<pack>/assets/` logos. `README.md`, `AGENTS.md`
+and `docs/` are maintained here; icon syncs must not overwrite or remove them.
 
 ## Index
 
