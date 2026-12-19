@@ -6,7 +6,7 @@ TRND that requires my personal explicit approval for anything that shares our co
 parties".
 Applies to: this repository and every other TRND repository. The same decision is recorded in each
 one. The Cloud copy is the reference:
-[TRND/Cloud ADR 0117](https://github.com/TRND/Cloud/blob/main/docs/architecture/adr/0117-sharing-source-code-with-a-third-party-needs-owner-approval.md).
+[TRND/Cloud ADR 0118](https://github.com/TRND/Cloud/blob/main/docs/architecture/adr/0118-sharing-source-code-with-a-third-party-needs-owner-approval.md).
 
 ## Context
 
