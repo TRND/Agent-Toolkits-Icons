@@ -69,6 +69,11 @@ gradient-stroke rasterizer defects, unscaled glyph geometry, and the absence
 of any committed art source. PR [TRND/Agent-Toolkits#954] ended that era; this
 mirror is the publishing half of that system.
 
+## Documentation
+
+- [Architecture and decision records](docs/architecture/README.md). `docs/` and `AGENTS.md` are
+  not published by Agent Toolkits; icon syncs must not overwrite or remove them.
+
 ## Branding & licensing
 
 Marks are TRND brand assets or TRND-authored geometric marks. Repo layout
